@@ -35,5 +35,5 @@
      from interface configuration mode change that interfaces mode to trunk
 #### switchport trunk native vlan <number>
      add that interface to the vlan in trunk mode
-#### interface range <interface name>+<number-number>
+#### interface range <interface name + number-number>
      from global configuration mode go into interface configuration for the range on interfaces entered
