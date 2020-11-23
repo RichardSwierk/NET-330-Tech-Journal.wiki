@@ -4,7 +4,7 @@ Welcome to the NET-330-Tech-Journal wiki!
 ### Assignments
 
      ##### Lab 2-1
-          [Subnet Design](https://github.com/RichardSwierk/NET-330-Tech-Journal/wiki/Subnet-Design)
+[Subnet Design](https://github.com/RichardSwierk/NET-330-Tech-Journal/wiki/Subnet-Design)
 
      ##### Lab 3-3
           [DHCP Server in PT](https://github.com/RichardSwierk/NET-330-Tech-Journal/wiki/DHCP-Server-in-PT)
